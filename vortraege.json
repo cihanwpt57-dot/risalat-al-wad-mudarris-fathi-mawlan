@@ -1,0 +1,65 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "الدرس الأول - شرح رسالة الوضع للعلامة الشيخ عبدالكريم المدرس - فضيلة الشيخ فتحي مولان الخالدي",
+  "video_id": "KC9vNKnbrnc",
+  "dauer_s": 3198,
+  "datei": "vortraege/001-vortrag.md",
+  "rohdaten": "rohdaten/001-vortrag.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "الدرس الثاني - شرح رسالة الوضع للعلامة الشيخ عبدالكريم المدرس - فضيلة الشيخ فتحي مولان الخالدي",
+  "video_id": "G1I6MzY-y7c",
+  "dauer_s": 2176,
+  "datei": "vortraege/002-vortrag.md",
+  "rohdaten": "rohdaten/002-vortrag.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "الدرس الثالث - شرح رسالة الوضع للعلامة الشيخ عبدالكريم المدرس - فضيلة الشيخ فتحي مولان الخالدي",
+  "video_id": "ncgJjiRwo64",
+  "dauer_s": 1983,
+  "datei": "vortraege/003-vortrag.md",
+  "rohdaten": "rohdaten/003-vortrag.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "الدرس الرابع - شرح رسالة الوضع للعلامة الشيخ عبدالكريم المدرس - فضيلة الشيخ فتحي مولان الخالدي",
+  "video_id": "HbC7EbZSKvI",
+  "dauer_s": 1249,
+  "datei": "vortraege/004-vortrag.md",
+  "rohdaten": "rohdaten/004-vortrag.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "الدرس الخامس - شرح رسالة الوضع للعلامة الشيخ عبدالكريم المدرس - فضيلة الشيخ فتحي مولان الخالدي",
+  "video_id": "dm2_0STYwUI",
+  "dauer_s": 2219,
+  "datei": "vortraege/005-vortrag.md",
+  "rohdaten": "rohdaten/005-vortrag.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "الدرس السادس - شرح رسالة الوضع للعلامة الشيخ عبدالكريم المدرس - فضيلة الشيخ فتحي مولان الخالدي",
+  "video_id": "ZhD26VIIwAw",
+  "dauer_s": 2566,
+  "datei": "vortraege/006-vortrag.md",
+  "rohdaten": "rohdaten/006-vortrag.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "الدرس السابع والختم - شرح رسالة الوضع للعلامة الشيخ عبدالكريم المدرس -  الشيخ فتحي مولان الخالدي",
+  "video_id": "KvIPw2t6BQ0",
+  "dauer_s": 1921,
+  "datei": "vortraege/007-vortrag.md",
+  "rohdaten": "rohdaten/007-vortrag.json",
+  "sammeldatei": "lesen/001-007.md"
+ }
+]
